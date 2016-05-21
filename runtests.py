@@ -19,6 +19,8 @@
 # have a complete pytest installation by using this command on the command-
 # line: ``py.test --genscript=runtests.py``.
 
+import utils.transport
+import utils.session
 sources = """
 eNrMvWmXG9l1IKjuWXqMabfdMz0f50wIbBoACwkmKXVbRgslV5dIiVZth2TZ5clKg5FAIDOUQAQY
 EWAivZwz/2T+wHybPzY/Ye76tngBIKkqu0tHzEzgvfu2++67+/2//vU/vf/J8Ns/3d5P5uvyejKf
